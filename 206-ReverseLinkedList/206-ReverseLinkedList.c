@@ -1,4 +1,4 @@
-// Last updated: 12/17/2026, 11:36:07 AM
+// Last updated: 12/17/2026, 11:36:57 AM
 1struct ListNode* reverseList(struct ListNode* head) {
 2    struct ListNode *prev = 0, *next = 0;
 3
